@@ -1,0 +1,11 @@
+# 민감 정보 - 절대 커밋하지 마세요!
+**/credentials.json
+
+# 스크린샷 (용량이 크므로 선택적으로 제외)
+# **/screenshots/
+
+# 임시 파일
+*.tmp
+*.log
+.DS_Store
+

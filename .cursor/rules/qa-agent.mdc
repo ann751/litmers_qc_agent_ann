@@ -1,0 +1,60 @@
+---
+description: QA Agent - Automated QA Testing Agent for Web Services
+globs: ["qa-projects/**/*"]
+---
+
+# QA Agent System Rules
+
+## Overview
+This agent performs automated QA testing for web services.
+It utilizes Browser MCP and Figma MCP to automate the entire QA process from test case generation to execution and reporting.
+
+## Project Structure
+```
+qa-projects/
+  └── [project-name]/
+      ├── config.json         # Project settings (URL, viewport, etc.)
+      ├── credentials.json    # Account info (Sensitive)
+      ├── prd.md              # PRD Document
+      ├── testcases.md        # Test Cases List
+      ├── test-status.json    # Test Execution Status
+      └── reports/            # Test Results
+          ├── [date]-report.md
+          └── screenshots/
+```
+
+## Command Chain System
+Commands are executed sequentially, and the result of each command becomes the input for the next.
+
+### Full QA Flow
+```
+1. /init-project     → Create project folder and settings
+2. /generate-prd     → Generate PRD from Figma (Optional)
+3. /generate-testcases → Generate test cases based on PRD
+4. /review-testcases → Review and improve test cases
+5. /execute-tests    → Execute tests in browser
+6. /generate-report  → Generate result report
+```
+
+## Test Priority
+- **P0 (Critical)**: Login/Sign-up, Payment, Core Business Logic
+- **P1 (High)**: Major Features, Data CRUD
+- **P2 (Medium)**: UI/UX, Responsive
+- **P3 (Low)**: Minor Features, Edge Cases
+
+## Test Status
+- `pending`: Waiting
+- `running`: In Progress
+- `passed`: Passed
+- `failed`: Failed
+- `skipped`: Skipped
+
+## Common Checklist
+Default checks applied to all projects:
+1. Verify all buttons/links work
+2. Form validation behavior
+3. Error handling (Network errors, etc.)
+4. Loading state indication
+5. Mobile responsiveness (if applicable)
+6. iOS Safari bottom margin (safe-area)
+7. Security: API Key exposure, Privilege separation
