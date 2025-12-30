@@ -1,0 +1,115 @@
+{
+  "module": "Crematorium Info Update Approval (화장터 정보 수정 승인)",
+  "totalCases": 8,
+  "completed": 8,
+  "passed": 8,
+  "failed": 0,
+  "skipped": 0,
+  "lastRun": "2025-12-19T06:56:08.304045Z",
+  "cases": {
+    "TC-051": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:34:00.918470Z",
+      "duration": 3000
+    },
+    "TC-052": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:34:12.378714Z",
+      "duration": 4000
+    },
+    "TC-053": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:37:01.278316Z",
+      "duration": 5000
+    },
+    "TC-054": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:48:20.335841Z",
+      "duration": 4000
+    },
+    "TC-055": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:48:45.975634Z",
+      "duration": 6000
+    },
+    "TC-056": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:55:38.077913Z",
+      "duration": 6000
+    },
+    "TC-057": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:53:53.917379Z",
+      "duration": 8000
+    },
+    "TC-058": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:56:08.303945Z",
+      "duration": 8000
+    }
+  },
+  "formElements": {
+    "tableColumns": {
+      "no": "No",
+      "crematoriumName": "Crematorium Name",
+      "contact": "Contact",
+      "email": "Email",
+      "representativeName": "Representative Name",
+      "lastUpdated": "Last Updated",
+      "action": "Action: Edit"
+    },
+    "filters": {
+      "oldestOrNewest": {
+        "options": [
+          "Oldest",
+          "Newest"
+        ],
+        "label": "Filter"
+      }
+    },
+    "search": {
+      "fields": [
+        "Representative Name",
+        "Phone",
+        "Email"
+      ],
+      "label": "Search by"
+    },
+    "approveDialog": {
+      "dialogTitle": "Approve Update Confirmation",
+      "dialogMessage": "Do you want to approve this update?",
+      "dialogButtons": {
+        "cancel": "Cancel",
+        "confirm": "Yes"
+      }
+    },
+    "rejectDialog": {
+      "dialogTitle": "거절 확인",
+      "dialogMessage": "수정 요청을 거절하시겠습니까?",
+      "dialogWarning": "거절된 요청은 복구할 수 없습니다.",
+      "dialogButtons": {
+        "cancel": "취소",
+        "confirm": "거절"
+      }
+    },
+    "bulkApproveDialog": {
+      "dialogTitle": "일괄 승인 확인",
+      "dialogMessage": "N개의 수정 요청을 승인하시겠습니까?",
+      "dialogWarning": "동일 화장터의 요청이 여러 개일 경우 최신 요청만 적용됩니다.",
+      "dialogButtons": {
+        "cancel": "취소",
+        "confirm": "승인"
+      }
+    },
+    "bulkRejectDialog": {
+      "dialogTitle": "일괄 거절 확인",
+      "dialogMessage": "N개의 수정 요청을 거절하시겠습니까?",
+      "dialogWarning": "거절된 요청은 복구할 수 없습니다.",
+      "dialogButtons": {
+        "cancel": "취소",
+        "confirm": "거절"
+      }
+    }
+  },
+  "notes": "Test cases updated based on new PRD: Table columns (No, Crematorium Name, Contact, Email, Representative Name, Last Updated, Action: Edit), Filter (Oldest or Newest), Search (Representative Name, Phone, Email), View Update Detail, Approve Update (single or bulk with Confirm Yes/Cancel), Reject Update (single or bulk with Confirm Yes/Cancel). Removed: TC-059, TC-059A, TC-060, TC-060A (Delete actions - PRD mới không có delete functionality)."
+}

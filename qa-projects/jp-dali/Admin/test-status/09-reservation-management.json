@@ -1,0 +1,125 @@
+{
+  "module": "Reservation Management (\uc608\uc57d \uad00\ub9ac)",
+  "totalCases": 12,
+  "completed": 11,
+  "passed": 11,
+  "failed": 0,
+  "skipped": 1,
+  "lastRun": "2025-12-19T06:19:33.154871Z",
+  "cases": {
+    "TC-058": {
+      "status": "passed",
+      "lastRun": "2025-12-19T04:41:45.530634Z",
+      "duration": 5000
+    },
+    "TC-059": {
+      "status": "passed",
+      "lastRun": "2025-12-19T04:59:36.067456Z",
+      "duration": 4000
+    },
+    "TC-060": {
+      "status": "passed",
+      "lastRun": "2025-12-19T04:42:25.342139Z",
+      "duration": 4000
+    },
+    "TC-061": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:12:38.559809Z",
+      "duration": 5000
+    },
+    "TC-062": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T06:12:50.749927Z",
+      "reason": "Custom date picker not visible/accessible in UI"
+    },
+    "TC-063": {
+      "status": "passed",
+      "lastRun": "2025-12-19T04:42:09.124149Z",
+      "duration": 3000
+    },
+    "TC-064": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:13:23.068283Z",
+      "duration": 8000
+    },
+    "TC-065": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:13:36.386435Z",
+      "duration": 6000
+    },
+    "TC-068": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:19:33.154871Z",
+      "duration": 6000
+    },
+    "TC-068A": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:13:51.684732Z",
+      "duration": 5000
+    },
+    "TC-071": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:14:03.953397Z",
+      "duration": 4000
+    },
+    "TC-072": {
+      "status": "passed",
+      "lastRun": "2025-12-19T06:14:13.686053Z",
+      "duration": 5000
+    }
+  },
+  "formElements": {
+    "filters": {
+      "status": {
+        "options": [
+          "ALL",
+          "Completed",
+          "In Use",
+          "Canceled"
+        ],
+        "label": "Status Filter"
+      },
+      "date": {
+        "options": [
+          "Recent 1 month",
+          "Recent 3 months",
+          "Recent 6 months",
+          "Recent 1 year",
+          "Custom"
+        ],
+        "label": "Date Filter"
+      }
+    },
+    "search": {
+      "fields": [
+        "Crematorium Name",
+        "Host Name",
+        "Reservation Name"
+      ],
+      "label": "Search by"
+    },
+    "reservationDetailModal": {
+      "reservationInformation": {
+        "purchaserName": "Purchaser Name",
+        "dateTime": "Date & Time (Reservation Date & Time)",
+        "crematoriumName": "Crematorium Name",
+        "furnaceType": "Furnace Type"
+      },
+      "deceasedInformation": {
+        "name": "Name",
+        "residentId": "Resident ID",
+        "gender": "Gender"
+      }
+    },
+    "cancelDialog": {
+      "dialogTitle": "\uc608\uc57d \uac15\uc81c \ucde8\uc18c \ud655\uc778",
+      "dialogMessage": "\ud574\ub2f9 \uc608\uc57d\uc744 \uac15\uc81c \ucde8\uc18c\ud558\uc2dc\uaca0\uc2b5\ub2c8\uae4c?",
+      "dialogWarning": "\ucde8\uc18c\ub41c \uc608\uc57d\uc740 \ubcf5\uad6c\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
+      "dialogButtons": {
+        "cancel": "\ucde8\uc18c",
+        "confirm": "\uac15\uc81c \ucde8\uc18c"
+      }
+    }
+  },
+  "notes": "Test cases updated based on PRD: No delete function - only cancel. Filter (Status with ALL option, Date), Search by (Crematorium Name, Host Name, Reservation Name - global search), Reservation Detail Modal (Reservation Information, Deceased Information), Cancel Reservation (from Detail modal or Multi selection - Confirm \uac15\uc81c \ucde8\uc18c/Cancel), Multi selection Cancel (Confirm \uac15\uc81c \ucde8\uc18c/Cancel). Canceled reservations remain visible in list with status \ucde8\uc18c."
+}

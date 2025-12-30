@@ -1,0 +1,56 @@
+{
+  "module": "Menu",
+  "totalCases": 9,
+  "completed": 9,
+  "passed": 2,
+  "failed": 0,
+  "skipped": 7,
+  "lastRun": "2025-12-15T09:25:50.087182Z",
+  "cases": {
+    "TC-023": {
+      "status": "passed",
+      "lastRun": "2025-12-15T09:24:32.507849Z",
+      "notes": "When logged in, header displays user icon and notification icon (with count badge). Menu options are accessible via these icons."
+    },
+    "TC-024": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T09:25:50.087182Z",
+      "notes": "Bookmark option not found in current UI. May be located elsewhere or not implemented."
+    },
+    "TC-025": {
+      "status": "passed",
+      "lastRun": "2025-12-15T09:24:32.507849Z",
+      "notes": "Clicking user icon in header navigates to My Profile page (/app/profile). Navigation works correctly."
+    },
+    "TC-026": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T09:25:50.087182Z",
+      "notes": "Will be tested in Notification module. Notification icon is visible in header."
+    },
+    "TC-027": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T09:25:50.087182Z",
+      "notes": "Requires logout. Will test when needed."
+    },
+    "TC-028": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T09:25:50.087182Z",
+      "notes": "Requires logout. Will test when needed."
+    },
+    "TC-029": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T09:25:50.087182Z",
+      "notes": "Requires testing login/logout flow. Will test when needed."
+    },
+    "TC-030": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T09:25:50.087182Z",
+      "notes": "Accessibility test - requires keyboard/screen reader testing."
+    },
+    "TC-031": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T09:25:50.087182Z",
+      "notes": "Responsive design test - requires viewport changes."
+    }
+  }
+}

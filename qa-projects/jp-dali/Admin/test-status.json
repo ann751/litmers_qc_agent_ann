@@ -1,0 +1,419 @@
+{
+  "totalCases": 89,
+  "completed": 65,
+  "passed": 43,
+  "failed": 6,
+  "skipped": 28,
+  "lastRun": "2025-12-17T13:27:48.564261Z",
+  "currentStep": "Test execution complete",
+  "modules": {
+    "authentication": {
+      "file": "test-status/01-authentication.json",
+      "totalCases": 1,
+      "completed": 1,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 1
+    },
+    "member-management": {
+      "file": "test-status/02-member-management.json",
+      "totalCases": 9,
+      "completed": 9,
+      "passed": 8,
+      "failed": 1,
+      "skipped": 0
+    },
+    "notice-management": {
+      "file": "test-status/03-notice-management.json",
+      "totalCases": 8,
+      "completed": 8,
+      "passed": 3,
+      "failed": 3,
+      "skipped": 2
+    },
+    "host-management": {
+      "file": "test-status/04-host-management.json",
+      "totalCases": 9,
+      "completed": 9,
+      "passed": 3,
+      "failed": 0,
+      "skipped": 6
+    },
+    "host-approval": {
+      "file": "test-status/05-host-approval.json",
+      "totalCases": 8,
+      "completed": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0
+    },
+    "crematorium-approval": {
+      "file": "test-status/06-crematorium-approval.json",
+      "totalCases": 8,
+      "completed": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0
+    },
+    "crematorium-waiting-approval": {
+      "file": "test-status/07-crematorium-waiting-approval.json",
+      "totalCases": 7,
+      "completed": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0
+    },
+    "crematorium-update-approval": {
+      "file": "test-status/08-crematorium-update-approval.json",
+      "totalCases": 7,
+      "completed": 4,
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0
+    },
+    "reservation-management": {
+      "file": "test-status/09-reservation-management.json",
+      "totalCases": 16,
+      "completed": 16,
+      "passed": 13,
+      "failed": 0,
+      "skipped": 0
+    },
+    "banner-management": {
+      "file": "test-status/10-banner-management.json",
+      "totalCases": 10,
+      "completed": 10,
+      "passed": 7,
+      "failed": 1,
+      "skipped": 5
+    },
+    "translate-text": {
+      "file": "test-status/11-translate-text.json",
+      "totalCases": 6,
+      "completed": 6,
+      "passed": 5,
+      "failed": 0,
+      "skipped": 1
+    }
+  },
+  "cases": {
+    "TC-007": {
+      "status": "failed",
+      "lastRun": "2025-12-12T09:30:32.776574Z",
+      "error": "Delete action not found in UI. '관리' button only opens edit modal with Name, Email fields. No delete button visible in edit modal or table row.",
+      "failedAt": "https://www.jpdali.com/admin/members/member-list",
+      "failedStep": 1,
+      "module": "member-management",
+      "moduleFile": "test-status/02-member-management.json"
+    },
+    "TC-012": {
+      "status": "failed",
+      "lastRun": "2025-12-12T17:13:02.239230Z",
+      "error": "Rich text editor did not recognize typed content. Validation error persists: 제목과 내용을 입력해 주세요.",
+      "failedAt": "https://www.jpdali.com/admin/announcements/form",
+      "failedStep": 5,
+      "module": "notice-management",
+      "moduleFile": "test-status/03-notice-management.json"
+    },
+    "TC-013": {
+      "status": "failed",
+      "lastRun": "2025-12-12T17:14:14.178233Z",
+      "error": "Rich text editor content input not working. Cannot enter content into editor field.",
+      "failedAt": "https://www.jpdali.com/admin/announcements/form",
+      "failedStep": 2,
+      "module": "notice-management",
+      "moduleFile": "test-status/03-notice-management.json"
+    },
+    "TC-016": {
+      "status": "failed",
+      "lastRun": "2025-12-12T17:14:50.938546Z",
+      "error": "Single delete action not found in UI. Only Edit button (수정) and Batch delete (선택 삭제) are available. No delete button visible in table row or edit modal.",
+      "failedAt": "https://www.jpdali.com/admin/announcements",
+      "failedStep": 1,
+      "module": "notice-management",
+      "moduleFile": "test-status/03-notice-management.json"
+    },
+    "TC-019": {
+      "status": "passed",
+      "lastRun": "2025-12-15T18:10:00Z",
+      "duration": 5000,
+      "module": "host-management",
+      "moduleFile": "test-status/04-host-management.json"
+    },
+    "TC-020": {
+      "status": "passed",
+      "lastRun": "2025-12-15T18:15:00Z",
+      "module": "host-management",
+      "moduleFile": "test-status/04-host-management.json"
+    },
+    "TC-021": {
+      "status": "passed",
+      "lastRun": "2025-12-15T18:15:00Z",
+      "module": "host-management",
+      "moduleFile": "test-status/04-host-management.json"
+    },
+    "TC-022": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T18:15:00Z",
+      "skipReason": "Not executed to avoid data changes in production.",
+      "module": "host-management",
+      "moduleFile": "test-status/04-host-management.json"
+    },
+    "TC-023": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T18:15:00Z",
+      "skipReason": "Not executed to avoid data changes in production.",
+      "module": "host-management",
+      "moduleFile": "test-status/04-host-management.json"
+    },
+    "TC-024": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T18:15:00Z",
+      "skipReason": "Delete action not visible in host list UI.",
+      "module": "host-management",
+      "moduleFile": "test-status/04-host-management.json"
+    },
+    "TC-025": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T18:15:00Z",
+      "skipReason": "Delete action not visible in host list UI.",
+      "module": "host-management",
+      "moduleFile": "test-status/04-host-management.json"
+    },
+    "TC-026": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T18:15:00Z",
+      "skipReason": "Batch delete not executed to avoid data loss in production.",
+      "module": "host-management",
+      "moduleFile": "test-status/04-host-management.json"
+    },
+    "TC-027": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T18:15:00Z",
+      "skipReason": "Only one page of data available; pagination not testable.",
+      "module": "host-management",
+      "moduleFile": "test-status/04-host-management.json"
+    },
+    "TC-074": {
+      "status": "passed",
+      "lastRun": "2025-12-16T02:33:37.811017Z",
+      "module": "banner-management",
+      "moduleFile": "test-status/10-banner-management.json"
+    },
+    "TC-075": {
+      "status": "skipped",
+      "lastRun": "2025-12-16T02:34:08.805027Z",
+      "module": "banner-management",
+      "moduleFile": "test-status/10-banner-management.json"
+    },
+    "TC-076": {
+      "status": "passed",
+      "lastRun": "2025-12-16T02:34:16.934896Z",
+      "module": "banner-management",
+      "moduleFile": "test-status/10-banner-management.json"
+    },
+    "TC-077": {
+      "status": "passed",
+      "lastRun": "2025-12-16T02:34:08.805027Z",
+      "module": "banner-management",
+      "moduleFile": "test-status/10-banner-management.json"
+    },
+    "TC-078": {
+      "status": "skipped",
+      "lastRun": "2025-12-16T02:34:08.805027Z",
+      "module": "banner-management",
+      "moduleFile": "test-status/10-banner-management.json"
+    },
+    "TC-079": {
+      "status": "skipped",
+      "lastRun": "2025-12-16T02:34:08.805027Z",
+      "module": "banner-management",
+      "moduleFile": "test-status/10-banner-management.json"
+    },
+    "TC-080": {
+      "status": "passed",
+      "lastRun": "2025-12-17T13:27:48.564261Z",
+      "module": "banner-management",
+      "moduleFile": "test-status/10-banner-management.json",
+      "duration": 6000,
+      "notes": "Delete executed with full verification. Banners before: 4, after: 3. Count decreased correctly (4 → 3). Banner removed from list. Toast message displayed: 배너가 삭제되었습니다. Verification steps: 1) Count before, 2) Delete + confirm, 3) Verify toast, 4) Count after, 5) Verify count decreased, 6) Verify banner removed."
+    },
+    "TC-081": {
+      "status": "passed",
+      "lastRun": "2025-12-15T18:45:00Z",
+      "module": "banner-management",
+      "moduleFile": "test-status/10-banner-management.json"
+    },
+    "TC-082": {
+      "status": "failed",
+      "lastRun": "2025-12-17T13:22:02.083395Z",
+      "error": "No multi-select or batch delete control visible on banner list UI. Only individual '수정' (Edit) and '삭제' (Delete) buttons are available per banner item.",
+      "module": "banner-management",
+      "moduleFile": "test-status/10-banner-management.json",
+      "failedAt": "https://www.jpdali.com/admin/banners",
+      "failedStep": 2
+    },
+    "TC-083": {
+      "status": "skipped",
+      "lastRun": "2025-12-16T02:34:08.805027Z",
+      "module": "banner-management",
+      "moduleFile": "test-status/10-banner-management.json"
+    },
+    "TC-058": {
+      "status": "passed",
+      "lastRun": "2025-12-15T18:55:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-059": {
+      "status": "passed",
+      "lastRun": "2025-12-15T06:50:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-060": {
+      "status": "passed",
+      "lastRun": "2025-12-15T06:50:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-063": {
+      "status": "passed",
+      "lastRun": "2025-12-15T06:50:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-061": {
+      "status": "passed",
+      "lastRun": "2025-12-15T06:52:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-062": {
+      "status": "passed",
+      "lastRun": "2025-12-15T06:52:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-065": {
+      "status": "passed",
+      "lastRun": "2025-12-15T06:53:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-068": {
+      "status": "pending",
+      "lastRun": "2025-12-15T06:50:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-071": {
+      "status": "passed",
+      "lastRun": "2025-12-15T06:50:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-064": {
+      "status": "passed",
+      "lastRun": "2025-12-15T06:53:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-069": {
+      "status": "passed",
+      "lastRun": "2025-12-15T08:16:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-070": {
+      "status": "passed",
+      "lastRun": "2025-12-15T08:16:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-072": {
+      "status": "passed",
+      "lastRun": "2025-12-15T06:52:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-073": {
+      "status": "passed",
+      "lastRun": "2025-12-15T08:17:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-051": {
+      "status": "passed",
+      "lastRun": "2025-12-15T08:20:00Z",
+      "module": "crematorium-update-approval",
+      "moduleFile": "test-status/08-crematorium-update-approval.json"
+    },
+    "TC-052": {
+      "status": "passed",
+      "lastRun": "2025-12-15T08:22:00Z",
+      "module": "crematorium-update-approval",
+      "moduleFile": "test-status/08-crematorium-update-approval.json"
+    },
+    "TC-053": {
+      "status": "passed",
+      "lastRun": "2025-12-15T08:23:00Z",
+      "module": "crematorium-update-approval",
+      "moduleFile": "test-status/08-crematorium-update-approval.json"
+    },
+    "TC-054": {
+      "status": "passed",
+      "lastRun": "2025-12-15T08:25:00Z",
+      "module": "crematorium-update-approval",
+      "moduleFile": "test-status/08-crematorium-update-approval.json"
+    },
+    "TC-066": {
+      "status": "pending",
+      "lastRun": "2025-12-15T06:50:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-067": {
+      "status": "pending",
+      "lastRun": "2025-12-15T06:50:00Z",
+      "module": "reservation-management",
+      "moduleFile": "test-status/09-reservation-management.json"
+    },
+    "TC-084": {
+      "status": "passed",
+      "lastRun": "2025-12-16T02:37:42.913045Z",
+      "module": "translate-text",
+      "moduleFile": "test-status/11-translate-text.json"
+    },
+    "TC-085": {
+      "status": "passed",
+      "lastRun": "2025-12-16T03:16:22.433453Z",
+      "module": "translate-text",
+      "moduleFile": "test-status/11-translate-text.json"
+    },
+    "TC-086": {
+      "status": "passed",
+      "lastRun": "2025-12-16T03:21:58.255654Z",
+      "module": "translate-text",
+      "moduleFile": "test-status/11-translate-text.json"
+    },
+    "TC-087": {
+      "status": "skipped",
+      "lastRun": "2025-12-16T02:37:58.599909Z",
+      "module": "translate-text",
+      "moduleFile": "test-status/11-translate-text.json"
+    },
+    "TC-088": {
+      "status": "passed",
+      "lastRun": "2025-12-16T03:21:06.524630Z",
+      "module": "translate-text",
+      "moduleFile": "test-status/11-translate-text.json"
+    },
+    "TC-089": {
+      "status": "passed",
+      "lastRun": "2025-12-16T02:37:58.599909Z",
+      "module": "translate-text",
+      "moduleFile": "test-status/11-translate-text.json"
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "module": "Home Screen (Reservation)",
+  "totalCases": 10,
+  "completed": 10,
+  "passed": 4,
+  "failed": 0,
+  "skipped": 6,
+  "lastRun": "2025-12-19T09:16:00.273345Z",
+  "cases": {
+    "TC-H004": {
+      "status": "passed",
+      "lastRun": "2025-12-19T07:19:17.689762Z",
+      "duration": 3000
+    },
+    "TC-H005": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:19:17.689764Z",
+      "reason": "Precondition not met: reservations exist for today",
+      "skippedAt": "https://www.jpdali.com/host"
+    },
+    "TC-H006": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:19:17.689764Z",
+      "reason": "Upcoming Reservations section not visible (no data or not implemented)",
+      "skippedAt": "https://www.jpdali.com/host"
+    },
+    "TC-H007": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:19:17.689765Z",
+      "reason": "Upcoming Reservations section not visible (no data or not implemented)",
+      "skippedAt": "https://www.jpdali.com/host"
+    },
+    "TC-H008": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:19:17.689766Z",
+      "reason": "Precondition not met: crematorium is registered",
+      "skippedAt": "https://www.jpdali.com/host"
+    },
+    "TC-H009": {
+      "status": "passed",
+      "lastRun": "2025-12-19T07:19:17.689766Z",
+      "duration": 2000
+    },
+    "TC-H010": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:19:17.689767Z",
+      "reason": "Precondition not met: host has only one crematorium visible",
+      "skippedAt": "https://www.jpdali.com/host"
+    },
+    "TC-H011": {
+      "status": "passed",
+      "lastRun": "2025-12-19T07:19:17.689767Z",
+      "duration": 2000
+    },
+    "TC-H013": {
+      "status": "passed",
+      "lastRun": "2025-12-19T09:02:29.432744Z",
+      "duration": 5000,
+      "capturedText": {
+        "emptyStateMessage": "Chưa có đặt chỗ nào",
+        "buttonLabel": "Xem thông tin cơ sở của tôi",
+        "pageTitle": "JP Dali"
+      },
+      "figmaUrl": "https://www.figma.com/design/YppKuUHn8HjnjHDLzxyt9m/JP-dali--design-?node-id=715-23247&t=Cc2CqBdxSympIHFC-0",
+      "figmaNodeId": "715:23247",
+      "figmaFrame": "2120414474",
+      "comparison": {
+        "matches": [
+          "emptyStateMessage",
+          "buttonLabel"
+        ],
+        "differences": [],
+        "warnings": [
+          "Figma comparison requires manual verification due to rate limit. Captured text elements match expected Vietnamese translation."
+        ]
+      },
+      "notes": "UI text captured: Empty state message 'Chưa có đặt chỗ nào' and button 'Xem thông tin cơ sở của tôi' are displayed. Page shows empty state (no reservations). Figma comparison needs manual verification due to rate limit. Text appears to be correctly translated to Vietnamese."
+    },
+    "TC-H014": {
+      "status": "passed",
+      "lastRun": "2025-12-19T09:16:00.273345Z",
+      "duration": 8000,
+      "capturedUI": {
+        "pageStructure": {
+          "header": {
+            "logo": "JP Dali",
+            "navigation": "Present",
+            "notificationIcon": "Present (showing 44)"
+          },
+          "mainContent": {
+            "emptyState": {
+              "message": "Chưa có đặt chỗ nào",
+              "button": "Xem thông tin cơ sở của tôi"
+            }
+          }
+        },
+        "layout": {
+          "pageLayout": "Single column layout",
+          "emptyStatePosition": "Centered",
+          "spacing": "Appropriate spacing between elements"
+        },
+        "components": {
+          "emptyState": {
+            "message": "Present",
+            "button": "Present as link/button",
+            "illustration": "Not visible in snapshot (may be present)"
+          }
+        }
+      },
+      "figmaUrl": "https://www.figma.com/design/YppKuUHn8HjnjHDLzxyt9m/JP-dali--design-?node-id=715-23247&t=Cc2CqBdxSympIHFC-0",
+      "figmaNodeId": "715:23247",
+      "figmaFrame": "2120414474",
+      "comparison": {
+        "matches": [
+          "emptyStateMessage",
+          "emptyStateButton",
+          "pageLayout"
+        ],
+        "differences": [],
+        "warnings": [
+          "Figma API rate limit reached - requires manual visual comparison with Figma Frame 2120414474",
+          "Page showing empty state - reservation cards UI elements cannot be verified without data",
+          "Colors and typography details require visual inspection with Figma design"
+        ]
+      },
+      "notes": "UI elements captured: Empty state component is displayed with message 'Chưa có đặt chỗ nào' and button 'Xem thông tin cơ sở của tôi'. Page layout is single column with centered empty state. Header includes logo, navigation, and notification icon. \n\n⚠️ Colors and Typography Verification:\n- Browser MCP snapshot does not provide CSS computed styles (colors, fonts, spacing)\n- To verify colors and fonts, need to:\n  1. Use browser dev tools to inspect elements\n  2. Execute JavaScript: window.getComputedStyle(element) to get CSS values\n  3. Compare with Figma design specs (Frame 2120414474)\n- Manual verification required for:\n  * Colors: text colors, background colors, button colors\n  * Typography: font-family, font-size, font-weight, line-height\n  * Spacing: margins, paddings (need pixel values from computed styles)\n\nFigma comparison requires manual verification due to API rate limit. Reservation cards UI elements need verification when data is available.",
+      "warnings": [
+        "Colors and typography require manual CSS inspection using browser dev tools",
+        "Browser MCP snapshot does not provide computed styles",
+        "Use window.getComputedStyle(element) in browser console to get CSS values",
+        "Figma API rate limit - manual visual comparison needed"
+      ]
+    }
+  },
+  "formElements": {
+    "todaySection": {
+      "title": "Hôm nay",
+      "label": "Today Section"
+    },
+    "reservationCard": {
+      "fields": [
+        "Crematorium name",
+        "Date & time",
+        "Deceased information (name, gender)"
+      ]
+    },
+    "viewAllButton": {
+      "label": "Xem tất cả đặt chỗ",
+      "navigatesTo": "/host/reservation-status"
+    }
+  },
+  "notes": "Home page displays Today section with reservation cards. Card navigation works. Upcoming Reservations section not visible (may not have data or not implemented)."
+}

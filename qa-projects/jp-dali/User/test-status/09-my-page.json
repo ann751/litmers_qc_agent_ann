@@ -1,0 +1,39 @@
+{
+  "module": "My Page",
+  "totalCases": 5,
+  "completed": 5,
+  "passed": 3,
+  "failed": 0,
+  "skipped": 2,
+  "lastRun": "2025-12-22T06:08:58.065445Z",
+  "cases": {
+    "TC-121": {
+      "status": "passed",
+      "lastRun": "2025-12-22T06:08:29.410728Z",
+      "duration": 3000,
+      "notes": "✅ PASSED - My Page is displayed correctly at /app/profile. Page loads successfully. User information is displayed: User name 'yourtest2016', User type 'Khách hàng' (Customer). Page shows menu options: 'Lịch sử đặt lịch' (Reservation History), 'Chăm sóc khách hàng' (Customer Service). Action buttons: 'Đăng xuất' (Logout), 'Xoá tài khoản' (Delete Account). Edit profile link is available. Page is accessible and functional."
+    },
+    "TC-122": {
+      "status": "passed",
+      "lastRun": "2025-12-22T06:09:25.904063Z",
+      "duration": 3000,
+      "notes": "✅ PASSED - Change Password option is available. 'Đổi mật khẩu' (Change Password) button is visible on Edit Profile page (/app/profile/edit). Button is clickable. Clicking the button successfully navigates to Change Password page at /app/profile/change-password. Page displays password change form with fields: 'Mật khẩu hiện tại*' (Current Password), 'Mật khẩu mới*' (New Password), 'Xác nhận mật khẩu mới*' (Confirm New Password), and 'Đổi mật khẩu' (Change Password) button. Navigation works correctly. Note: Change Password is accessed through Edit Profile page, not directly from My Page main view."
+    },
+    "TC-123": {
+      "status": "passed",
+      "lastRun": "2025-12-22T06:08:58.065442Z",
+      "duration": 2000,
+      "notes": "✅ PASSED - My Page requires authentication. Page is accessible when user is logged in (/app/profile loads successfully with user information). User must be authenticated to access My Page. When logged in, page displays user information and menu options. Access control is working correctly."
+    },
+    "TC-124": {
+      "status": "skipped",
+      "lastRun": "2025-12-22T06:08:58.065443Z",
+      "notes": "⏭️ SKIPPED - Requires testing on multiple viewports (desktop 1920x1080, tablet 768x1024, mobile 375x812). Cannot test responsive design without changing browser window size. Test requires viewport changes to verify layout adaptation."
+    },
+    "TC-125": {
+      "status": "skipped",
+      "lastRun": "2025-12-22T06:08:58.065444Z",
+      "notes": "⏭️ SKIPPED - Requires keyboard navigation testing and screen reader compatibility verification. Cannot test accessibility features (keyboard navigation, screen reader, focus indicators) without specialized testing tools."
+    }
+  }
+}

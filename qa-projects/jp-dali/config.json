@@ -1,0 +1,34 @@
+{
+  "projectName": "jp-dali",
+  "baseUrl_admin": "https://jpdali.com/admin",
+  "baseUrl_user": "https://jpdali.com",
+  "environment": "test",
+  "viewports": {
+    "desktop": { "width": 1920, "height": 1080 },
+    "tablet": { "width": 768, "height": 1024 },
+    "mobile": { "width": 375, "height": 812 }
+  },
+  "testViewports": ["desktop"],
+  "features": {
+    "auth": true,
+    "responsive": false,
+    "payment": false
+  },
+  "notionQaPageId": "https://www.notion.so/cigroio/QA-2923aae9a894807cbe3ac8d5666d30ce",
+  "notionQaDataSourceId": "2c43aae9-a894-802c-a9b3-000beb8c4912",
+  "figmaDesigns": {
+    "admin-base": "https://www.figma.com/design/laVunWKbRNSJyGrcFXXc2N/JP-Dali-Client-?node-id=23350-2037&t=AoTnuzfDn9f6lnZx-0",
+    "member-list": null,
+    "host-list": null,
+    "host-approval": null,
+    "reservation-management": null,
+    "crematorium-approval": null,
+    "crematorium-waiting-approval": null,
+    "crematorium-update-approval": null,
+    "notice-management": null,
+    "banner-management": null
+  },
+  "createdAt": "2025-12-11T09:31:56Z",
+  "lastTestedAt": null
+}
+

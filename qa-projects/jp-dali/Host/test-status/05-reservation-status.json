@@ -1,0 +1,133 @@
+{
+  "module": "Reservation Status",
+  "totalCases": 14,
+  "completed": 10,
+  "passed": 5,
+  "failed": 1,
+  "skipped": 5,
+  "lastRun": "2025-12-19T09:00:02.885419Z",
+  "cases": {
+    "TC-H041": {
+      "status": "passed",
+      "lastRun": "2025-12-19T07:19:36.944524Z",
+      "duration": 3000
+    },
+    "TC-H042": {
+      "status": "passed",
+      "lastRun": "2025-12-19T07:19:36.944525Z",
+      "duration": 4000
+    },
+    "TC-H043": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:19:36.944525Z",
+      "reason": "Date filter dropdown exists but needs manual testing of all options",
+      "skippedAt": "https://www.jpdali.com/host/reservation-status"
+    },
+    "TC-H044A": {
+      "status": "pending"
+    },
+    "TC-H044B": {
+      "status": "pending"
+    },
+    "TC-H045": {
+      "status": "failed",
+      "lastRun": "2025-12-19T07:40:45.582779Z",
+      "error": "Detail Page field order differs from expected: 1) Furnace type/option (Service 3) is displayed above Crematorium name (Crematorium Flower), but expected order in PRD was Crematorium name first, then Furnace type/option. 2) Deceased Information is correctly displayed below User (Reserver) Information as expected.",
+      "failedAt": "https://www.jpdali.com/host/reservation-status/289c022a-13ce-4eb1-8529-26d7ca61efbc",
+      "failedStep": 4,
+      "notionTicketId": "2ce3aae9-a894-8121-b8f5-ca6235349ff2"
+    },
+    "TC-H046": {
+      "status": "passed",
+      "lastRun": "2025-12-19T07:19:36.944527Z",
+      "duration": 2000
+    },
+    "TC-H047": {
+      "status": "passed",
+      "lastRun": "2025-12-19T07:19:36.944527Z",
+      "duration": 2000
+    },
+    "TC-H048": {
+      "status": "passed",
+      "lastRun": "2025-12-19T07:19:36.944527Z",
+      "duration": 2000
+    },
+    "TC-H049": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:19:36.944528Z",
+      "reason": "Cannot verify without access to other hosts' data",
+      "skippedAt": "https://www.jpdali.com/host/reservation-status"
+    },
+    "TC-H050": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:19:36.944528Z",
+      "reason": "Precondition not met: reservations exist",
+      "skippedAt": "https://www.jpdali.com/host/reservation-status"
+    },
+    "TC-H051": {
+      "status": "pending"
+    },
+    "TC-H052": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T09:00:02.885419Z",
+      "reason": "Precondition not met: Cannot create empty state - filters do not result in no matches with current data. Page has many reservations and filters do not create empty state.",
+      "skippedAt": "https://www.jpdali.com/host/reservation-status"
+    }
+  },
+  "formElements": {
+    "statusFilters": {
+      "options": [
+        "Tất cả",
+        "Đặt chỗ hoàn tất",
+        "Sử dụng hoàn tất",
+        "Đã hủy"
+      ],
+      "label": "Status Filter"
+    },
+    "dateFilter": {
+      "options": [
+        "1 tháng gần đây"
+      ],
+      "label": "Date Range Filter"
+    },
+    "cancellationNote": {
+      "text": "*Để hủy đặt chỗ, vui lòng liên hệ với quản trị viên!",
+      "label": "Cancellation Notice"
+    },
+    "hinhThucFilter": {
+      "label": "Hình thức (Form/Type) Filter",
+      "options": []
+    },
+    "suSoHuuFilter": {
+      "label": "Sự sở hữu (Ownership) Filter",
+      "options": []
+    },
+    "reservationCard": {
+      "crematoriumDetail": {
+        "status": "Visible (e.g., Đặt chỗ hoàn tất)",
+        "submittedDate": "Visible (format: YYYY.MM.DD HH:MM:SS)",
+        "crematoriumName": "Visible",
+        "furnaceType": "May be in detail page",
+        "address": "May be in detail page"
+      },
+      "userInformation": {
+        "name": "Visible",
+        "phone": "Visible",
+        "ageGender": "May be in detail page"
+      },
+      "reservationDateTime": {
+        "label": "Ngày và giờ đặt",
+        "format": "Visible (may be truncated in card)"
+      },
+      "deceasedInformation": {
+        "name": "Visible",
+        "gender": "Visible",
+        "cardID": "Visible (Số Căn cước công dân/CMND)"
+      },
+      "price": "May be in detail page",
+      "deathCertificate": "May be in detail page",
+      "notes": "May be in detail page"
+    }
+  },
+  "notes": "Reservation Status page loads correctly. Status filters work. Cards display detailed information including Crematorium Detail (Status, Submitted Date, Thumbnail, Name, Furnace, Address), User Information (Name, Age, Gender, Phone), Reservation Date & Time, Price, Deceased Information (Name, Age, Gender, CardID, Death certificate number, Notes). New filters: hình thức (Form/Type), sự sở hữu (Ownership). Sorting is descending by reservation date/time. Date range filter applies to creation date (created_at). Card navigation works. Cancellation note is displayed. URL is /host/reservation-status. **Detail Page Field Order**: 1) Furnace type/option (Service 3) displayed above Crematorium name (Crematorium Flower), 2) Deceased Information displayed below User (Reserver) Information."
+}

@@ -1,0 +1,78 @@
+{
+  "module": "Crematorium Management - Waiting for Approval (화장터 관리 - 승인 대기)",
+  "totalCases": 8,
+  "completed": 0,
+  "passed": 0,
+  "failed": 0,
+  "skipped": 0,
+  "lastRun": null,
+  "cases": {
+    "TC-044": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-045": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-046": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-047": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-048": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-049": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-050": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-050A": {
+      "status": "pending",
+      "lastRun": null
+    }
+  },
+  "formElements": {
+    "tableColumns": {
+      "no": "NO",
+      "crematoriumName": "Crematorium Name",
+      "contact": "Contact",
+      "email": "Email",
+      "representativeName": "Representative Name",
+      "registrationDate": "Registration Date",
+      "action": "Action"
+    },
+    "detailModal": {
+      "companyInfo": "Company Info",
+      "representativeInfo": "Representative Info",
+      "crematoriumInfo": "Crematorium Info",
+      "furnaceOptions": "Furnace Options",
+      "operatingHours": "Operating Hours"
+    },
+    "approveDialog": {
+      "dialogTitle": "Approve Registration Confirmation",
+      "dialogMessage": "Do you want to approve this crematorium registration?",
+      "dialogButtons": {
+        "cancel": "Cancel",
+        "confirm": "Yes"
+      }
+    },
+    "rejectDialog": {
+      "dialogTitle": "Reject Registration Confirmation",
+      "dialogMessage": "Do you want to reject this crematorium registration?",
+      "dialogButtons": {
+        "cancel": "Cancel",
+        "confirm": "Yes"
+      }
+    }
+  },
+  "notes": "Test cases updated based on new PRD: Pending Registration List (NO, Crematorium Name, Contact, Email, Representative Name, Registration Date, Action), View Crematorium Detail (company info, representative info, crematorium info, furnace options, operating hours), Approve Registration (single or bulk with Confirm Yes/Cancel), Reject Registration (single or bulk with Confirm Yes/Cancel). Removed: TC-049, TC-049A, TC-050, TC-050A (Delete actions - PRD mới không có delete functionality)."
+}

@@ -1,0 +1,84 @@
+{
+  "module": "Member Management (회원 관리)",
+  "totalCases": 9,
+  "completed": 0,
+  "passed": 0,
+  "failed": 0,
+  "skipped": 0,
+  "lastRun": null,
+  "cases": {
+    "TC-002": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-003": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-004": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-005": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-006": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-007": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-008": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-009": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-009A": {
+      "status": "pending",
+      "lastRun": null
+    }
+  },
+  "formElements": {
+    "tableColumns": {
+      "no": "No.",
+      "name": "Name",
+      "phoneNumber": "Phone Number",
+      "email": "Email",
+      "joinDate": "Join Date",
+      "action": "Action"
+    },
+    "sorting": {
+      "options": ["Oldest", "Newest"],
+      "label": "Sort by Created Date"
+    },
+    "search": {
+      "fields": ["Name", "Phone", "Email"],
+      "label": "Search by"
+    },
+    "editMemberModal": {
+      "editableFields": {
+        "name": "Name"
+      },
+      "readOnlyFields": {
+        "phoneNumber": "Phone Number",
+        "email": "Email",
+        "joinDate": "Join Date"
+      }
+    },
+    "deleteDialog": {
+      "dialogTitle": "Delete Member Confirmation",
+      "dialogMessage": "Deleted accounts cannot be recovered.",
+      "dialogButtons": {
+        "cancel": "Cancel",
+        "confirm": "Yes"
+      }
+    }
+  },
+  "notes": "Test cases updated based on new PRD: Member Table (No., Name, Phone Number, Email, Join Date, Action), Sort by Created Date (Oldest or Newest), Search by Name/Phone/Email, Edit Member (Click Manage → Modal opened, Editable fields → Name only, Submit changes → updates applied, Cancel → no changes applied), Delete Member (single or multi-select with Confirm Yes/Cancel)."
+}

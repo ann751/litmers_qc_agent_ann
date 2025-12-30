@@ -1,0 +1,67 @@
+{
+  "module": "Authentication",
+  "totalCases": 10,
+  "completed": 6,
+  "passed": 5,
+  "failed": 0,
+  "skipped": 1,
+  "lastRun": "2025-12-22T03:29:38.211428Z",
+  "cases": {
+    "TC-001": {
+      "status": "passed",
+      "lastRun": "2025-12-22T03:29:38.211155Z",
+      "notes": "Login successful with phone: 0395796702. User session confirmed - redirected to home page (/). Header shows user menu icons (bookmarks, profile, notification).",
+      "duration": 5000
+    },
+    "TC-002": {
+      "status": "passed",
+      "lastRun": "2025-12-22T03:12:47.401985Z",
+      "duration": 22214,
+      "notes": "Login form uses phone number (not email). Entered invalid phone format 'invalid-phone'. Login button remained disabled, preventing submission. User remains on login page. This validates that invalid phone format prevents login attempt."
+    },
+    "TC-003": {
+      "status": "skipped",
+      "lastRun": "2025-12-22T03:12:52.914991Z",
+      "reason": "Requires valid user phone number credentials to test invalid password scenario",
+      "skippedAt": "https://www.jpdali.com/login?view=phone"
+    },
+    "TC-004": {
+      "status": "passed",
+      "lastRun": "2025-12-22T03:12:58.667234Z",
+      "duration": 5752,
+      "notes": "Left phone field empty, entered password. Login button remained disabled, preventing submission. User remains on login page. Validation prevents login with empty phone field."
+    },
+    "TC-005": {
+      "status": "passed",
+      "lastRun": "2025-12-22T03:13:07.605962Z",
+      "duration": 8938,
+      "notes": "Entered phone number, left password field empty. Login button remained disabled, preventing submission. User remains on login page. Validation prevents login with empty password field."
+    },
+    "TC-006": {
+      "status": "passed",
+      "lastRun": "2025-12-22T03:13:16.601044Z",
+      "duration": 8995,
+      "notes": "Tested invalid phone formats: 'test', 'test@', '@domain.com', 'test@domain'. Login button remained disabled for all invalid formats, preventing submission. Form validation works correctly for phone number format."
+    },
+    "TC-007": {
+      "status": "pending",
+      "lastRun": null,
+      "notes": ""
+    },
+    "TC-008": {
+      "status": "pending",
+      "lastRun": null,
+      "notes": ""
+    },
+    "TC-009": {
+      "status": "pending",
+      "lastRun": null,
+      "notes": ""
+    },
+    "TC-010": {
+      "status": "pending",
+      "lastRun": null,
+      "notes": ""
+    }
+  }
+}

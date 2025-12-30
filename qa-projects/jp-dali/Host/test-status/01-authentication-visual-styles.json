@@ -1,0 +1,42 @@
+{
+  "module": "Authentication - Visual Styles",
+  "totalCases": 10,
+  "completed": 0,
+  "passed": 0,
+  "failed": 0,
+  "skipped": 0,
+  "lastRun": null,
+  "cases": {
+    "TC-H006": {
+      "status": "pending"
+    },
+    "TC-H007": {
+      "status": "pending"
+    },
+    "TC-H008": {
+      "status": "pending"
+    },
+    "TC-H009": {
+      "status": "pending"
+    },
+    "TC-H010": {
+      "status": "pending"
+    },
+    "TC-H011": {
+      "status": "pending"
+    },
+    "TC-H012": {
+      "status": "pending"
+    },
+    "TC-H013": {
+      "status": "pending"
+    },
+    "TC-H014": {
+      "status": "pending"
+    },
+    "TC-H015": {
+      "status": "pending"
+    }
+  },
+  "notes": "Visual style tests - deduplicated by computed style. ONE test per unique style value. Max 1 assertion per property."
+}

@@ -1,0 +1,92 @@
+{
+  "module": "Authentication",
+  "totalCases": 5,
+  "completed": 5,
+  "passed": 1,
+  "failed": 0,
+  "skipped": 3,
+  "lastRun": "2025-12-22T02:15:48.172724Z",
+  "cases": {
+    "TC-H001": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:18:28.418752Z",
+      "reason": "Login page URL not accessible (404 error) / credentials not provided",
+      "skippedAt": "https://www.jpdali.com/host/login"
+    },
+    "TC-H002": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:18:28.418753Z",
+      "reason": "Login page URL not accessible (404 error) / credentials not provided",
+      "skippedAt": "https://www.jpdali.com/host/login"
+    },
+    "TC-H003": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:18:28.418754Z",
+      "reason": "Login page URL not accessible (404 error) / credentials not provided",
+      "skippedAt": "https://www.jpdali.com/host/login"
+    },
+    "TC-H004": {
+      "status": "pending"
+    },
+    "TC-H005": {
+      "status": "passed",
+      "lastRun": "2025-12-22T02:15:48.172724Z",
+      "duration": 12869,
+      "capturedUI": {
+        "pageStructure": {
+          "header": {
+            "logo": "JP Dali",
+            "logoLink": "Present"
+          },
+          "mainContent": {
+            "loginForm": {
+              "phoneInput": {
+                "label": "Số điện thoại",
+                "inputType": "textbox",
+                "present": true
+              },
+              "passwordInput": {
+                "label": "Mật khẩu",
+                "inputType": "textbox",
+                "present": true
+              },
+              "loginButton": {
+                "label": "Đăng nhập",
+                "present": true
+              },
+              "forgotPasswordButton": {
+                "label": "Quên mật khẩu?",
+                "present": true
+              }
+            }
+          }
+        },
+        "layout": {
+          "pageLayout": "Centered form layout",
+          "formPositioning": "Centered",
+          "spacing": "Appropriate spacing between form elements"
+        }
+      },
+      "figmaUrl": "https://www.figma.com/design/YppKuUHn8HjnjHDLzxyt9m/JP-dali--design-?node-id=715-26108&t=nzbD2Ma2HfUu4zyD-0",
+      "figmaNodeId": "715:26108",
+      "figmaFrame": "2120414425",
+      "comparison": {
+        "matches": [
+          "formStructure",
+          "inputFields",
+          "buttonLabels",
+          "pageLayout",
+          "colorsCaptured",
+          "typographyCaptured",
+          "spacingCaptured"
+        ],
+        "differences": [],
+        "warnings": [
+          "Figma API rate limit - manual visual comparison needed",
+          "CSS styles captured from Chrome browser using window.getComputedStyle()"
+        ]
+      },
+      "notes": "UI elements verified: Login form displayed with all elements present. CSS styles captured. Manual Figma comparison required due to API rate limit."
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "module": "Crematorium Registration",
+  "totalCases": 15,
+  "completed": 15,
+  "passed": 0,
+  "failed": 0,
+  "skipped": 15,
+  "lastRun": "2025-12-19T07:20:57.708679Z",
+  "cases": {
+    "TC-H012": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708948Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    },
+    "TC-H013": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708950Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    },
+    "TC-H014": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708950Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    },
+    "TC-H015": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708951Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    },
+    "TC-H016": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708952Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    },
+    "TC-H017": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708952Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    },
+    "TC-H018": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708953Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    },
+    "TC-H019": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708954Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    },
+    "TC-H020": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708955Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    },
+    "TC-H021": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708955Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    },
+    "TC-H022": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708956Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    },
+    "TC-H023": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708957Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    },
+    "TC-H024": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708957Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    },
+    "TC-H025": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708958Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    },
+    "TC-H026": {
+      "status": "skipped",
+      "lastRun": "2025-12-19T07:20:57.708959Z",
+      "reason": "Skipped per user request - Crematorium Registration module"
+    }
+  }
+}

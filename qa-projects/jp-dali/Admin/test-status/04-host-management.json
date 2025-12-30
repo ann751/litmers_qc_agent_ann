@@ -1,0 +1,76 @@
+{
+  "module": "Host Management (호스트 관리)",
+  "totalCases": 7,
+  "completed": 0,
+  "passed": 0,
+  "failed": 0,
+  "skipped": 0,
+  "lastRun": null,
+  "cases": {
+    "TC-019": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-020": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-021": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-022": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-023": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-024": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-025": {
+      "status": "pending",
+      "lastRun": null
+    }
+  },
+  "formElements": {
+    "tableColumns": {
+      "no": "No.",
+      "companyName": "Company Name",
+      "phoneNumber": "Phone Number",
+      "email": "Email",
+      "representativeName": "Representative Name",
+      "joinDate": "Join Date",
+      "action": "Action: Edit"
+    },
+    "sorting": {
+      "options": ["Oldest", "Newest"],
+      "label": "Sort by Created Date"
+    },
+    "search": {
+      "fields": ["Name", "Phone", "Email"],
+      "label": "Search by"
+    },
+    "hostDetailModal": {
+      "companyName": "Company Name",
+      "phoneNumber": "Phone Number",
+      "email": "Email",
+      "companyAddress": "Company Address",
+      "representativeName": "Representative Name",
+      "representativePhoneNumber": "Phone Number"
+    },
+    "deleteDialog": {
+      "dialogTitle": "Delete Host Confirmation",
+      "dialogMessage": "Do you want to delete this host?",
+      "dialogWarning": "Deleted accounts cannot be recovered.",
+      "dialogButtons": {
+        "cancel": "Cancel",
+        "confirm": "Yes"
+      }
+    }
+  },
+  "notes": "Test cases updated based on new PRD: Approved Host List (No., Company Name, Phone Number, Email, Representative Name, Join Date, Action: Edit), Sort by Created Date (Oldest or Newest), Search by Name/Phone/Email, View Host Detail (Click Edit → Modal opened with Company Name, Phone Number, Email, Company Address, Representative Name, Phone Number), Multi selection Delete (Confirm Yes/Cancel). Removed: TC-024 (Individual delete), TC-025 (Cancel individual delete) - PRD mới chỉ có Multi selection delete."
+}

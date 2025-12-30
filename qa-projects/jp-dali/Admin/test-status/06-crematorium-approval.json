@@ -1,0 +1,86 @@
+{
+  "module": "Crematorium Management - Approval (화장터 관리 - 승인)",
+  "totalCases": 9,
+  "completed": 0,
+  "passed": 0,
+  "failed": 0,
+  "skipped": 0,
+  "lastRun": null,
+  "cases": {
+    "TC-036": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-037": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-038": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-039": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-040": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-041": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-042": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-043": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-043A": {
+      "status": "pending",
+      "lastRun": null
+    },
+    "TC-043B": {
+      "status": "pending",
+      "lastRun": null
+    }
+  },
+  "formElements": {
+    "tableColumns": {
+      "no": "NO",
+      "crematoriumName": "Crematorium Name",
+      "contactNumber": "Contact Number",
+      "email": "Email",
+      "representativeName": "Representative Name",
+      "registrationDate": "Registration Date",
+      "action": "Action: Edit"
+    },
+    "sorting": {
+      "options": ["Latest", "Oldest"],
+      "label": "Sort by registration"
+    },
+    "search": {
+      "fields": ["Name", "Contact", "Email"],
+      "label": "Search by"
+    },
+    "detailPage": {
+      "companyInfo": "Company Info",
+      "crematoriumBasicInfo": "Crematorium Basic Info",
+      "furnaceList": "Furnace List",
+      "operatingHours": "Operating Hours"
+    },
+    "deleteDialog": {
+      "dialogTitle": "Delete Crematorium Confirmation",
+      "dialogMessage": "Do you want to delete this crematorium?",
+      "dialogWarning": "Deleted crematoriums cannot be restored.",
+      "dialogButtons": {
+        "cancel": "Cancel",
+        "confirm": "Yes"
+      }
+    }
+  },
+  "notes": "Test cases updated based on new PRD: Crematorium List (NO, Crematorium Name, Contact Number, Email, Representative Name, Registration Date, Action: Edit), Sort by Latest/Oldest, Search by Name/Contact/Email, View Crematorium Detail (View button), Edit Crematorium (Manage button with Cancel Edit), Multi selection Delete (Confirm Yes/Cancel). Removed: Individual delete - PRD mới chỉ có Multi selection delete."
+}

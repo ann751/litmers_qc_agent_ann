@@ -1,0 +1,49 @@
+{
+  "module": "Notification",
+  "totalCases": 7,
+  "completed": 7,
+  "passed": 0,
+  "failed": 1,
+  "skipped": 6,
+  "lastRun": "2025-12-15T09:26:10.139982Z",
+  "cases": {
+    "TC-032": {
+      "status": "failed",
+      "lastRun": "2025-12-15T09:26:10.139982Z",
+      "error": "Notification page URL not found. Tried /app/notifications and /notifications, both return 404.",
+      "failedAt": "https://www.jpdali.com/app/notifications",
+      "failedStep": 1,
+      "notes": "Notification icon is visible in header with count badge (19), but clicking it or navigating to notification URLs returns 404. Notification may be displayed in dropdown/modal instead of separate page."
+    },
+    "TC-033": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T09:26:10.139982Z",
+      "notes": "Cannot test - notification page URL not found."
+    },
+    "TC-034": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T09:26:10.139982Z",
+      "notes": "Cannot test - notification page URL not found."
+    },
+    "TC-035": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T09:26:10.139982Z",
+      "notes": "Cannot test - notification page URL not found."
+    },
+    "TC-036": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T09:26:10.139982Z",
+      "notes": "Requires logout to test. Will test when needed."
+    },
+    "TC-037": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T09:26:10.139982Z",
+      "notes": "Responsive design test - requires viewport changes."
+    },
+    "TC-038": {
+      "status": "skipped",
+      "lastRun": "2025-12-15T09:26:10.139982Z",
+      "notes": "Accessibility test - requires keyboard/screen reader testing."
+    }
+  }
+}

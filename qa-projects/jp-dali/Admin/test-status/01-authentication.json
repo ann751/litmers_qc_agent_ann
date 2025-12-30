@@ -1,0 +1,17 @@
+{
+  "module": "Authentication",
+  "totalCases": 1,
+  "completed": 1,
+  "passed": 1,
+  "failed": 0,
+  "skipped": 0,
+  "lastRun": "2025-12-19T03:28:14.548333Z",
+  "cases": {
+    "TC-001": {
+      "status": "passed",
+      "lastRun": "2025-12-19T03:28:14.548330Z",
+      "duration": 23433,
+      "notes": "TC-001 Execution with Chrome browser (via Browser MCP extension):\n\u2705 Step 1: Navigate to https://www.jpdali.com/admin/login - SUCCESS\n\u2705 Step 2: Enter email: admin@jpdali.com (slowly mode) - SUCCESS\n\u2705 Step 3: Enter password: **** (slowly mode) - SUCCESS\n\u2705 Step 4: Click login button (\ub85c\uadf8\uc778) - SUCCESS\n\u2705 Login successful:\n   - Button changed to '\ub85c\uadf8\uc778 \uc911...' (Logging in...) and disabled\n   - Form fields disabled during login\n   - POST request to /api/admin/login observed\n   - Redirected to: /admin/members/member-list\n   - Member list page loaded successfully\n   - Member table visible with 4 members (Phi Hoang, yourtest2016, User test 001, Ghe vay sao 12)\n   - Sidebar navigation visible with admin menu\n   - User info displayed: admin / admin@jpdali.com\n\u2705 Session established\n\nBrowser: Chrome (via Browser MCP extension)\nNote: Using correct Browser MCP tool names (mcp_cursor-browser-extension_*) resolved the form submission issue."
+    }
+  }
+}

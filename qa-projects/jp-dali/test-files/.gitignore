@@ -1,0 +1,20 @@
+# Ignore actual test files (they may contain test data)
+# Keep only scripts and README
+*.jpg
+*.jpeg
+*.png
+*.pdf
+*.gif
+*.bmp
+
+# But keep the create script and documentation
+!create-test-files.sh
+!README.md
+!QUICK_START.md
+!.gitkeep
+!.gitignore
+
+# Exception: Keep sample files that are safe to commit
+# Uncomment if you want to commit sample test files:
+# !death-certificate-sample.jpg
+# !invalid-file.pdf

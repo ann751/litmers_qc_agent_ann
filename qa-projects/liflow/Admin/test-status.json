@@ -1,0 +1,773 @@
+{
+  "totalCases": 120,
+  "completed": 0,
+  "passed": 0,
+  "failed": 0,
+  "skipped": 0,
+  "lastRun": null,
+  "currentStep": "Initialized",
+  "modules": {
+    "01-administrator-account-management": {
+      "name": "Administrator Account Management",
+      "totalCases": 22,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 22
+    },
+    "02-member-management": {
+      "name": "Member Management",
+      "totalCases": 26,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 26
+    },
+    "03-product-management": {
+      "name": "Product Management",
+      "totalCases": 15,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 15
+    },
+    "05-content-recipe-management": {
+      "name": "Content (Recipe) Management",
+      "totalCases": 29,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 29
+    },
+    "07-coupon-listing": {
+      "name": "Coupon Listing",
+      "totalCases": 28,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "pending": 28
+    }
+  },
+  "cases": {
+    "TC-001": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P0"
+    },
+    "TC-002": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P0"
+    },
+    "TC-003": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-004": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-005": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-006": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-007": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-008": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-009": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-010": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-011": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-012": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-013": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P0"
+    },
+    "TC-014": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-015": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-016": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-017": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-018": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P1"
+    },
+    "TC-019": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P2"
+    },
+    "TC-020": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P0"
+    },
+    "TC-021": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P2"
+    },
+    "TC-022": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "01-administrator-account-management",
+      "priority": "P2"
+    },
+    "TC-023": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P0"
+    },
+    "TC-024": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P0"
+    },
+    "TC-025": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-026": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-027": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-028": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-029": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-030": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-031": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-032": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-033": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-034": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-035": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-036": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-037": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-038": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-039": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P0"
+    },
+    "TC-040": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P0"
+    },
+    "TC-041": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-042": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-043": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-044": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-045": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P1"
+    },
+    "TC-046": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P2"
+    },
+    "TC-047": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P2"
+    },
+    "TC-048": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "02-member-management",
+      "priority": "P2"
+    },
+    "TC-049": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P0"
+    },
+    "TC-050": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P0"
+    },
+    "TC-051": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P1"
+    },
+    "TC-052": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P1"
+    },
+    "TC-053": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P1"
+    },
+    "TC-054": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P1"
+    },
+    "TC-055": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P1"
+    },
+    "TC-056": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P1"
+    },
+    "TC-057": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P1"
+    },
+    "TC-058": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P1"
+    },
+    "TC-059": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P1"
+    },
+    "TC-060": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P0"
+    },
+    "TC-061": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P1"
+    },
+    "TC-062": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P2"
+    },
+    "TC-063": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "03-product-management",
+      "priority": "P2"
+    },
+    "TC-064": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P0"
+    },
+    "TC-065": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P0"
+    },
+    "TC-066": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P0"
+    },
+    "TC-067": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P0"
+    },
+    "TC-068": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-069": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-070": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-071": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-072": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-073": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-074": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-075": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-076": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-077": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-078": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-079": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-080": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-081": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-082": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-083": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-084": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-085": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P0"
+    },
+    "TC-086": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-087": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-088": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P0"
+    },
+    "TC-089": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-090": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P1"
+    },
+    "TC-091": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P2"
+    },
+    "TC-092": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "05-content-recipe-management",
+      "priority": "P2"
+    },
+    "TC-093": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P0"
+    },
+    "TC-094": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P0"
+    },
+    "TC-095": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P0"
+    },
+    "TC-096": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-097": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-098": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-099": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-100": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-101": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-102": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-103": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-104": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-105": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-106": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-107": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-108": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-109": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-110": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-111": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P2"
+    },
+    "TC-112": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P0"
+    },
+    "TC-113": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-114": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-115": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P2"
+    },
+    "TC-116": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-117": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-118": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P2"
+    },
+    "TC-119": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    },
+    "TC-120": {
+      "status": "pending",
+      "lastRun": null,
+      "module": "07-coupon-listing",
+      "priority": "P1"
+    }
+  }
+}
