@@ -24,7 +24,7 @@ Ask the user for the following information:
 
 ### 2. Create Folder Structure
 ```
-qa-projects/[project-name]/
+[project-name]/
 ├── config.json
 ├── credentials.json
 ├── prd.md (empty file)

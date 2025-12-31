@@ -1,0 +1,84 @@
+{
+  "totalCases": 69,
+  "completed": 10,
+  "passed": 9,
+  "failed": 1,
+  "skipped": 0,
+  "lastRun": "2025-12-18T10:35:00.000Z",
+  "summary": {
+    "P0": 28,
+    "P1": 20,
+    "P2": 18,
+    "P3": 0
+  },
+  "categories": {
+    "authentication": 6,
+    "login": 5,
+    "home": 3,
+    "requestHousing": 8,
+    "browseListings": 9,
+    "propertyDetail": 7,
+    "bookTour": 7,
+    "signContract": 7,
+    "profile": 7,
+    "navigation": 4,
+    "performance": 3,
+    "responsive": 3
+  },
+  "cases": {
+    "TC-LOGIN-001": {
+      "status": "passed",
+      "executedAt": "2025-12-16T10:00:00.000Z",
+      "notes": "Page loads successfully with HomeAlong title"
+    },
+    "TC-LOGIN-002": {
+      "status": "passed",
+      "executedAt": "2025-12-16T10:00:00.000Z",
+      "notes": "Landing page displays correctly with process steps"
+    },
+    "TC-LOGIN-003": {
+      "status": "passed",
+      "executedAt": "2025-12-18T10:25:00.000Z",
+      "notes": "Visual design verified: Pretendard font loads, CSS applied, all step icons and background load correctly"
+    },
+    "TC-LOGIN-004": {
+      "status": "passed",
+      "executedAt": "2025-12-18T10:26:00.000Z",
+      "notes": "Mobile layout (375x812) works correctly, all assets load, no console errors"
+    },
+    "TC-LOGIN-005": {
+      "status": "passed",
+      "executedAt": "2025-12-18T10:28:00.000Z",
+      "notes": "Desktop layout (1920x1080) adapts correctly, no layout errors"
+    },
+    "TC-AUTH-001": {
+      "status": "passed",
+      "executedAt": "2025-12-16T10:00:00.000Z",
+      "notes": "Google Sign-up button visible on landing page"
+    },
+    "TC-AUTH-002": {
+      "status": "passed",
+      "executedAt": "2025-12-16T10:05:00.000Z",
+      "notes": "Google OAuth flow completed successfully, redirected to home page"
+    },
+    "TC-AUTH-005": {
+      "status": "failed",
+      "executedAt": "2025-12-18T10:33:00.000Z",
+      "error": "Session not persisted - User logged out unexpectedly when navigating to home page",
+      "failedAt": "https://homealong.bubbleapps.io/version-test/home_page",
+      "failedStep": 4,
+      "notionTicketId": "2cd3aae9-a894-8144-acde-c7dd49780681",
+      "notes": "Navigating to /home_page redirects to login page (/), session was not maintained"
+    },
+    "TC-HOME-001": {
+      "status": "passed",
+      "executedAt": "2025-12-16T10:08:00.000Z",
+      "notes": "Dashboard loads with navigation icons, house images, and user data after login"
+    },
+    "TC-NAV-001": {
+      "status": "passed",
+      "executedAt": "2025-12-16T10:10:00.000Z",
+      "notes": "Bottom navigation works: Home, Tips, MyPage accessible"
+    }
+  }
+}

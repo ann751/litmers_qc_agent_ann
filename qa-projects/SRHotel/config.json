@@ -1,0 +1,20 @@
+{
+  "projectName": "SRHotel",
+  "baseUrl": "https://app.smartfront.co.kr/",
+  "environment": "staging",
+  "viewports": {
+    "desktop": { "width": 1920, "height": 1080 },
+    "tablet": { "width": 768, "height": 1024 },
+    "mobile": { "width": 375, "height": 812 }
+  },
+  "testViewports": ["desktop"],
+  "features": {
+    "auth": true,
+    "responsive": false,
+    "payment": false
+  },
+  "notionQaPageId": "https://www.notion.so/cigroio/2a73aae9a8948038a72bc5b77e4fd3db?v=2a73aae9a89480819243000cae5f3464",
+  "createdAt": "2025-12-22T00:00:00.000Z",
+  "lastTestedAt": "2025-12-22T15:30:00.000Z"
+}
+

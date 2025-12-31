@@ -1,0 +1,20 @@
+{
+  "projectName": "Homealong-project",
+  "baseUrl": "https://homealong.bubbleapps.io/version-test",
+  "environment": "staging",
+  "viewports": {
+    "desktop": { "width": 1920, "height": 1080 },
+    "tablet": { "width": 768, "height": 1024 },
+    "mobile": { "width": 375, "height": 812 }
+  },
+  "testViewports": ["mobile", "desktop"],
+  "features": {
+    "auth": true,
+    "responsive": true,
+    "payment": false
+  },
+  "notionQaPageId": "https://www.notion.so/cigroio/QA-Homealong-25b3aae9a8948082b167c7fb93f3206d?v=1c17ffd928ee40c49e1609846976038a",
+  "createdAt": "2025-12-15T00:00:00.000Z",
+  "lastTestedAt": null
+}
+

@@ -1,0 +1,21 @@
+{
+  "parent": {
+    "data_source_id": "2c73aae9-a894-807e-82dc-000bcdd3aa43"
+  },
+  "pages": [
+    {
+      "properties": {
+        "Description": "[TC-022] Colombia Language Option Missing from Language Selection List",
+        "Screen": [
+          "Select Language"
+        ],
+        "Role": [
+          "Customer"
+        ],
+        "Severity": "High",
+        "Status": "Pending"
+      },
+      "content": "## Bug Description\n\nThe language selection screen does not include a \"Colombia\" or \"Spanish (Colombia)\" language option, even though general Spanish (\"E pañol\") is available.\n\n## Steps to Reproduce\n1. Navigate to https://app.smartfront.co.kr/\n2. Log in with customer credentials\n3. Click \"CALL\" button\n4. Navigate to Language Selection screen\n5. Click \"もっと見る\" (See more)\n6. Observe - Colombia is missing from the language list\n\n## Impact\n- Colombian guests may not find their preferred language variant\n- Reduced accessibility for Colombian market\n\n## Test Case Reference\n- TC-022: Navigate to full Language List screen\n- Page: 03-consultant-language\n- Priority: P1"
+    }
+  ]
+}

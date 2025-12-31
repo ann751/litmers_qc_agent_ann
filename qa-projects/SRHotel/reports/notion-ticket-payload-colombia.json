@@ -1,0 +1,17 @@
+{
+  "parent": {
+    "data_source_id": "2a73aae9-a894-8079-a9fa-000b4acef1ee"
+  },
+  "pages": [
+    {
+      "properties": {
+        "Description": "[TC-021] Colombia Language Option Missing from Language Selection List",
+        "Feature": [],
+        "Severity": "High",
+        "Status": "Not started",
+        "Platform": "Web Mobile"
+      },
+      "content": "## Bug Description\n\nThe language selection screen does not include a \"Colombia\" or \"Spanish (Colombia)\" language option. While general Spanish (\"Español\") is available, there is no specific Colombia language variant in the language list.\n\n## Steps to Reproduce\n1. Navigate to https://app.smartfront.co.kr/\n2. Click \"프론트 직원 호출 • CALL\" button from home screen\n3. Navigate to Language Selection screen (/language-selection)\n4. Click \"더보기\" (More/View all) button to see full language list\n5. Observe - Colombia language is missing from the language list\n\n## Expected Behavior\nColombia language option should be available in the language selection list, either as:\n- \"Colombia\" or \"Español (Colombia)\" with Colombia flag 🇨🇴\n\n## Actual Behavior\nColombia language is not present in the language list. Available languages include: Korean, Japanese, English, Chinese, Spanish, Vietnamese, Thai, Bahasa Indonesia, Hindi, German, Italian, Portuguese, Arabic, Chinese Traditional, Bahasa Melayu, Filipino, French, Russian, Dutch, Turkish.\n\n## Impact\n- Colombian guests may not find their preferred language variant\n- Reduced accessibility for Colombian market\n- Potential user experience issues for Colombian Spanish speakers\n\n## Test Case Reference\n- **TC-021**: Language options display with flags\n- **Page**: 03-consultant-language (Consultant Profile + Language Selection)\n- **Priority**: P1\n- **Category**: UI/UX\n- **Failed URL**: https://app.smartfront.co.kr/language-selection\n\n## Full Language List Observed\n- 한국어 (Korean)\n- 日本語 (Japanese)\n- English\n- 汉语 (Chinese Simplified)\n- Español (Spanish)\n- Tiếng Việt (Vietnamese)\n- ไทย (Thai)\n- Bahasa Indonesia\n- हिन्दी (Hindi)\n- German\n- Italiano (Italian)\n- Português (Portuguese)\n- العربية (Arabic)\n- 中文(繁體) (Chinese Traditional)\n- Bahasa Melayu (Malay)\n- Filipino\n- Français (French)\n- Русский (Russian)\n- Nederlands (Dutch)\n- Türkçe (Turkish)\n\n**Missing**: Colombia / Español (Colombia) 🇨🇴"
+    }
+  ]
+}
